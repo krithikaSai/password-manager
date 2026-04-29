@@ -18,49 +18,23 @@ This application is a secure, organisation-level password manager built with Rea
 This application uses three roles. Every new sign-up defaults to **Viewer**.
 
 ### 👁️ Viewer
-This is the base role which can browse and use stored credentials but cannot modify anything.
-
-| Permission | Access |
-|---|---|
-| View all stored credentials | ✅ |
-| Copy passwords to clipboard | ✅ |
-| Add new credentials | ❌ |
-| Delete credentials | ❌ |
-| View audit logs | ❌ |
-| Manage team members | ❌ |
-| Export backup | ❌ |
+This is the base role which can browse and use stored credentials but cannot modify or delete anything. Viewer role also cannot see the audit logs or members in the organization. 
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/viewer.png" width="300"/>
 
 ---
 
 ### 🛡️ Admin
-Can manage the vault but cannot manage users or export data.
+Can manage the vault but cannot manage users or export audit logs data.
 
-| Permission | Access |
-|---|---|
-| View all stored credentials | ✅ |
-| Copy passwords to clipboard | ✅ |
-| Add new credentials | ✅ |
-| Delete credentials | ✅ |
-| View audit logs | ✅ |
-| Manage team members | ❌ |
-| Export backup | ❌ |
-
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/admin-1.png" width="300"/>
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/admin-2.png" width="300"/>
 ---
 
 ### 👑 Owner
-Full access. There should only be one Owner per organisation.
+Full access and there can only be one Owner per organisation.
 
-| Permission | Access |
-|---|---|
-| View all stored credentials | ✅ |
-| Copy passwords to clipboard | ✅ |
-| Add new credentials | ✅ |
-| Delete credentials | ✅ |
-| View audit logs | ✅ |
-| Manage team members | ✅ |
-| Promote / demote user roles | ✅ |
-| Remove users | ✅ |
-| Export backup (CSV) | ✅ |
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/owner-1.png" width="300"/>
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/owner-2.png" width="300"/>
 
 ---
 
