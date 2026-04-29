@@ -19,22 +19,22 @@ This application uses three roles. Every new sign-up defaults to **Viewer**.
 
 ### 👁️ Viewer
 This is the base role which can browse and use stored credentials but cannot modify or delete anything. Viewer role also cannot see the audit logs or members in the organization. 
-<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/viewer.png" width="300"/>
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/viewer.png" width="600"/>
 
 ---
 
 ### 🛡️ Admin
 Can manage the vault but cannot manage users or export audit logs data.
 
-<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/admin-1.png" width="300"/>
-<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/admin-2.png" width="300"/>
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/admin-1.png" width="600"/>
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/admin-2.png" width="600"/>
 ---
 
 ### 👑 Owner
 Full access and there can only be one Owner per organisation.
 
-<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/owner-1.png" width="300"/>
-<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/owner-2.png" width="300"/>
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/owner-1.png" width="600"/>
+<img src="https://raw.githubusercontent.com/krithikaSai/password-manager/main/images/owner-2.png" width="600"/>
 
 ---
 
